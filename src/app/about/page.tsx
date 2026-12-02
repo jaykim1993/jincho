@@ -6,30 +6,28 @@ export default function AboutPage() {
 
       <section className="flex flex-col gap-4 text-sm leading-relaxed text-muted-foreground">
         <p>
-          Jin is a Computer Science PhD student at the University of Iowa, advised by
-          Dr. Rahul Singh.
+          I am a computer science PhD student at the University of Iowa, advised by
+          Dr. Octav Chipara.
         </p>
         <p>
-          His work sits at the intersection of computer science and biomedicine, drawing
-          on computer vision, computational topology, and research software tools. He
-          builds topological frameworks for analyzing high-dimensional data — from
-          multivariate time series such as ECoG and high-resolution manometry, to
-          biomedical imaging like bright-field microscopy and fMRI.
+          I focus on solving biomedical problems using computer science techniques, particularly in the areas of computational topology and machine learning. My research interests include biomedical data analysis (imaging, physiological time series), developing pilot research software tools, mainly for cancer and brain research.
         </p>
         <p>
-          Outside of research, he enjoys editing underwater photos and videos captured
+          Outside of research, I enjoy editing underwater photos and videos captured
           on scuba diving trips.
         </p>
       </section>
 
       <section className="flex flex-col gap-3">
         <h2 className="font-heading text-lg font-semibold text-foreground">
-          Collaborating Institutions
+          Collaborators
         </h2>
         <ul className="flex flex-col gap-1.5 text-sm text-muted-foreground">
-          <li>University of Iowa Health Care — Otolaryngology, Neurosurgery</li>
-          <li>University of Wisconsin–Madison — Otolaryngology</li>
-          <li>University of Manitoba — Human Anatomy &amp; Cell Science</li>
+          <li>U. Iowa Human Brain Research Lab - Brain Functional Connectivity for Voice Pitch Control</li>
+          <li>U. Iowa Otolaryngology Hoffman Lab - Swallowing Disorders using High Resolution Manometry and Computational Topology</li>
+          <li>U. Wisconsin Dr. McCulloch Lab - Swallowing Disorders using High Resolution Manometry and Computational Topology</li>
+          <li>U. Manitoba Dr. Ghavami Lab - Lipid Remodeling and Temozolomide Resistance</li>
+          <li>Yonsei U. Dr. Na Young Kim Lab - Gait & Cognition</li>
         </ul>
       </section>
     </div>
