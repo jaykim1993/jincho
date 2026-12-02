@@ -8,10 +8,10 @@ type Experience = {
 // EDUCATION/EXPERIENCE/AWARDS 전부 정적 배열, 갱신 시 여기만 수정.
 const EDUCATION = [
   {
-    degree: "PhD in Computer Science",
+    degree: "PhD Student in Computer Science",
     org: "University of Iowa",
     period: "Current",
-    description: "Advised by Dr. Rahul Singh.",
+    description: "Advised by Dr. Octav Chipara.",
   },
 ];
 
