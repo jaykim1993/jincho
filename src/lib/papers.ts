@@ -27,7 +27,7 @@ export const PAPERS: Paper[] = [
     authors: "Hyunjin Cho, Rahul Singh",
     venue: "International Symposium on Visual Computing (ISVC)",
     year: "2025",
-    href: "https://uiowajincho.github.io/publications/2025-12-10%20ISVC2025/",
+    href: "https://link.springer.com/chapter/10.1007/978-3-032-14495-9_29",
   },
   {
     title: "FOXP2 expression in the rodent, rhesus monkey, and human brainstem",
@@ -35,13 +35,13 @@ export const PAPERS: Paper[] = [
       "Eric Vallin, Brian Mostaert, Emma Thayer, Hyunjin Cho, Matthew R. Hoffman, Martin Cassell, Douglas Van Daele",
     venue: "Journal of Speech, Language, and Hearing Research",
     year: "2025",
-    href: "https://uiowajincho.github.io/publications/2025-08-14%20FoxP2/",
+    href: "https://pubs.asha.org/doi/full/10.1044/2025_JSLHR-24-00332",
   },
   {
     title: "GVPT — A software for guided visual pitch tracking",
     authors: "Hyunjin Cho, Farhad Tabasi, Jeremy D. Greenlee, Rahul Singh",
     venue: "arXiv (preprint)",
     year: "2025",
-    href: "https://uiowajincho.github.io/publications/2025-05-01%20GVPT/",
+    href: "https://arxiv.org/abs/2505.00750",
   },
 ];

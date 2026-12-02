@@ -29,7 +29,7 @@ export default function HomePage() {
         <p className="max-w-2xl text-base leading-relaxed text-muted-foreground">
           I&apos;m a Computer Science PhD student at the University of Iowa and the
           founder of Rad Science Inc., a research engineering company. My work sits at
-          the intersection of computational topology, software engineering and
+          the intersection of computational topology, machine learning, software engineering and
           biomedicine. You can find my research papers and software projects below,
           or learn more about me and my collaborators on the About page.
         </p>
