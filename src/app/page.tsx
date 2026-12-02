@@ -9,9 +9,9 @@ const LATEST_PAPERS = PAPERS.slice(0, 4);
 const LATEST_PROJECTS = PROJECTS.slice(0, 2);
 
 const INTERESTS = [
-  "Computer Vision",
   "Computational Topology",
-  "Biomedical Imaging",
+  "Machine Learning",
+  "Biomedical Data Analysis",
   "Research Software",
 ] as const;
 
@@ -24,15 +24,14 @@ export default function HomePage() {
           Computer Science &middot; University of Iowa
         </p>
         <h1 className="font-heading text-4xl font-semibold text-foreground sm:text-5xl">
-          Hyunjin Cho 
+          Hyunjin Cho
         </h1>
         <p className="max-w-2xl text-base leading-relaxed text-muted-foreground">
           I&apos;m a Computer Science PhD student at the University of Iowa and the
-          founder of Rad Science, a research engineering company. My work sits at
-          the intersection of computer vision, computational topology, and
-          biomedicine — building tools that turn high-dimensional signals and
-          images, from ECoG to organoid microscopy, into something researchers can
-          actually use.
+          founder of Rad Science Inc., a research engineering company. My work sits at
+          the intersection of computational topology, software engineering and
+          biomedicine. You can find my research papers and software projects below,
+          or learn more about me and my collaborators on the About page.
         </p>
         <ul className="flex flex-wrap gap-2">
           {INTERESTS.map((interest) => (
